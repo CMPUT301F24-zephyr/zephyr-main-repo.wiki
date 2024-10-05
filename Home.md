@@ -11,4 +11,11 @@
 | Zhikun Liu      | ezliu    | [lzkunnn](https://github.com/lzkunnn)     |
 
 ### Project Part 2 Deliverables:
-* [Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
+* [Product Backlog](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
+* [User Interface Mockups and Storyboard Sequences] INSERT PAGE LINK HERE
+* [Object-Oriented Analysis] INSERT PAGE LINK HERE
+* [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
+
+### Other Useful Links:
+* [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+* [Project Part 2 -- Preparation](https://ualberta-cmput301.github.io/projects/project_part2.html)
