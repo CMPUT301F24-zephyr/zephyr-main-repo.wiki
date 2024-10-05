@@ -1,4 +1,4 @@
-# Welcome to the zephyr-main-repo wiki!
+# Welcome to the zephyr wiki!
 
 ### Team Members:
 | Name            | CCID     | GitHub                                    |
