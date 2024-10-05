@@ -12,8 +12,8 @@
 
 ### Project Part 2 Deliverables:
 * [Product Backlog](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
-* [User Interface Mockups and Storyboard Sequences] INSERT PAGE LINK HERE
-* [Object-Oriented Analysis] INSERT PAGE LINK HERE
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [Object-Oriented Analysis](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis)
 * [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
 
 ### Other Useful Links:
