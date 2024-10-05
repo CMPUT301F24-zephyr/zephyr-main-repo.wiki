@@ -8,7 +8,7 @@
 | Jonathan Fjeld  | jfjeld   | [jfjeld15](https://github.com/jfjeld15)   |
 | Moe Chamas      | mchamas  | [moe-jo99](https://github.com/moe-jo99)   |
 | Tejas Narayan   | tnarayan | [Tjasn159](https://github.com/tjasn159)   |
-| Zhikun Liu      | ezliu    | [lzkunnn](https://github.com/lzkunnn)     |
+| Eric (Zhikun) Liu      | ezliu    | [lzkunnn](https://github.com/lzkunnn)     |
 
 ### Project Part 2 Deliverables:
 * [Product Backlog](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
