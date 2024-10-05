@@ -11,3 +11,4 @@
 | Zhikun Liu      | ezliu    | [lzkunnn](https://github.com/lzkunnn)     |
 
 ### Project Part 2 Deliverables:
+* [Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
