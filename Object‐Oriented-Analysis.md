@@ -1,5 +1,5 @@
 THIS IS WHERE THE CRC CARDS WILL GO
-# THIS IS CURRENTLY JONATHAN DUMPING IDEAS FOR CLASSES NOTE THAT EVERYTHING IS SUBJECT TO CHANGE. PLEASE READ THOROUGHLY.
+# THIS IS CURRENTLY JONATHAN DUMPING IDEAS FOR CLASSES. NOTE THAT EVERYTHING IS SUBJECT TO CHANGE. PLEASE READ THOROUGHLY.
 
 # MainActivity
 This is obvi,,, this is the main class that houses the onCreate method that the program runs on. **FOR ORGANIZATION SAKE, I SUGGEST WE KEEP THIS CLASS AS SHORT AS POSSIBLE.** We can put button functionality (onClickListeners, etc.) in each of their own respective fragments. _For an example of this, create a new basic views activity in Android Studio. Notice that the button functionality for each screen is done via lambda expressions in their own fragments (FirstFragment.java and SecondFragment.java), while the MainActivity remains fairly empty except the floating access button which can be clicked from either fragment (global buttons, could be useful for something like a sidebar or menu in the UI)._
