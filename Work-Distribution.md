@@ -1,6 +1,7 @@
 # Part 2
 
 ### Aafiya
+* UI Mockups
 
 ### Eric
 
@@ -16,3 +17,4 @@
 
 ### Tejas
 * Product Backlog organization
+* UI Mockups 
