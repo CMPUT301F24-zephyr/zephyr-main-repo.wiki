@@ -1,4 +1,4 @@
-# Entrant
+### Entrant
 | Responsibilities                                                                                  | Collaborators  |
 |---------------------------------------------------------------------------------------------------|----------------|
 | Stores and has getters/setters for user Name, Email, Phone number, location, and profile picture. | ProfilePicture |
