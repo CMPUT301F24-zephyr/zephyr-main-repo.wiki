@@ -1,3 +1,4 @@
+This page is a record of our individual contributions to the project.
 # Part 2
 
 ### Aafiya
@@ -11,6 +12,7 @@
 ### Jonathan
 * Wiki basic design
 * Initial planning and refinements for Object-Oriented Analysis
+* CRC card formation
 
 ### Moe
 * Product Backlog organization
