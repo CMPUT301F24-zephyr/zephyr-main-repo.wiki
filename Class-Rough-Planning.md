@@ -82,7 +82,7 @@ This class stores all the data for an event. Created for organization of the **O
 * Method that generates a QR code for the event
 ### Events are saved by being added to System>EventsList
 
-# Profile Picture
+# ProfilePicture
 This class is used for storing a user's profile picture. Should have a getter and setter. If no profile picture is set, a default one is generated from the user's name. I suggest we have 2 constructors:
 * ProfilePicture(String userName): This constructor will generate a profile picture based on the user's name
 * ProfilePicture(Image file): This sets the profile picture to an uploaded image file
