@@ -18,4 +18,5 @@
 
 ### Other Useful Links:
 * [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+* [Class Rough Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Class-Rough-Planning)
 * [Project Part 2 -- Preparation](https://ualberta-cmput301.github.io/projects/project_part2.html)
