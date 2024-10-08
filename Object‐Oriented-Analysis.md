@@ -1,9 +1,9 @@
 ### Entrant
 | Responsibilities                                                                                  | Collaborators  |
 |---------------------------------------------------------------------------------------------------|----------------|
-| Stores and has getters/setters for user Name, Email, Phone number, location, and profile picture. | ProfilePicture |
+| Stores and has getters/setters for user Name, Email, Phone number, location, and profile picture. | Pictures       |
 | Keeps track of which waitlists the user is a part of.                                             | Event          |
-| Keeps track of which events the user has been chosen for.                                         |                |
+| Keeps track of which events the user has been chosen for.                                         | System         |
 | Keeps track of which events the user has not been chosen for.                                     |                |
 | Allows user to opt-in and opt-out of recieving notifications                                      |                |
 
@@ -12,26 +12,51 @@
 |------------------------------------------------------------------------------------------------------------|---------------|
 | Stores a list of the events created by an organizer.                                                       | Event         |
 | Create and update events.                                                                                  | Entrant       |
-| Create and manage facilities. | |
-| Store list of facilities managed by an organizer. | |
+| Create and manage facilities. | System |
+| Store list of facilities managed by an organizer. | QRCode                                                                 |
 | Store hash data of generated QR codes. | |
 | View the waitlist of entrants for events, as well as their status (waiting, enrolled, pending, cancelled). |               |
 | Send notifications to entrants, specificy who is notified                                                  |               |
-| Can run lotteries to choose a specified number of entrants from an event waitlist                          |               |
+| Can run lotteries (in [Event class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#event)) to choose a specified number of entrants from an event waitlist                          |               |
 
 ### Admin
-
+| Responsibilities                          | Collaborators |
+|-------------------------------------------|---------------|
+| Remove events                             | Event         |
+| Remove profiles                           | Entrant       |
+| Remove images                             | Organizer     |
+| Remove hashed QR code data                | Facility      |
+| Browse events                             | System        |
+| Browse profiles                           | Pictures      |
+| Browse images                             | QRCode        |
+| Remove facilities that violate app policy |               |
 
 ### System
+| Responsibilities                          | Collaborators |
+|-------------------------------------------|---------------|
+| Stores a list of all Events               | Event         |
+| Stores a list of all Organizers           | Organizer     |
+| Stores a list of all Entrants             | Entrant       |
+| Stores a list of all Pictures             | Pictures      |
+| Can add or delete items from above lists. |               |
+| Connects to and updates Firebase database |               |
 
-
-### ProfilePicture
-
+### Pictures
+| Responsibilities                                                  | Collaborators |
+|-------------------------------------------------------------------|---------------|
+| Store a user-input picture (i.e. event posters, profile pictures) | System        |
+| Generate a default picture from a string                          |               |
 
 ### Facility
-
+*_I did not write anything for this yet but I feel like this is a class we will need_*
 
 ### Event
+| Responsibilities                                                                  | Collaborators |
+|-----------------------------------------------------------------------------------|---------------|
+| Store, get and set the event name, poster, and QR code                            | System        |
+| Optionally store a maximum waitlist size                                          | Organizer     |
+| Store event waitlist, pending entrants, enrolled entrants, and cancelled entrants | Entrant       |
+| Run the lottery to select a specified number of entrants on the waitlist          | QRCode        |
+| Notify winners/losers of lottery                                                  | Pictures      |
 
-
-### QRCodeGenerator
+### QRCode
