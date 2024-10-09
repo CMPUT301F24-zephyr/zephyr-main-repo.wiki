@@ -8,6 +8,7 @@ This page is a record of our individual contributions to the project.
 
 ### Hana
 * Product Backlog organization
+* Story Board Creation and organization
 
 ### Jonathan
 * Wiki basic design
