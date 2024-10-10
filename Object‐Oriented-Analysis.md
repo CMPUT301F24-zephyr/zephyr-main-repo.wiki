@@ -50,11 +50,7 @@
 | Generate a default picture from a string                          |               |
 
 ### Facility
-*rough draft*
-| Responsibilities                     | Collaborators |
-|--------------------------------------|---------------|
-| set account facility                 | System        |
-| get account facility                 | System        |
+might need later
 
 
 ### Event
@@ -76,13 +72,13 @@
 ### Firebase
 | Responsibilities                          | Collaborators |
 |-------------------------------------------|---------------|
-| Add an event to the cloud                 | Organizer/Sys |
-| Updates a current event from the cloud    | Organizer/Sys |
-| Deletes an event from the cloud           | Organizer/Sys |
-| Adds a user to an event database          | Organizer/Sys |
-| Deletes a user from an event database     | Organizer/Sys |
+| Add an event to the cloud                 | System        |
+| Updates a current event from the cloud    | System        |
+| Deletes an event from the cloud           | System        |
+| Adds a user to an event database          | System        |
+| Deletes a user from an event database     | System        |
 
 ### Geolocation
 | Responsibilities                          | Collaborators |
 |-------------------------------------------|---------------|
-| Getter for location of user               | System        |
+| Getter for location of user               | Entrant       |
