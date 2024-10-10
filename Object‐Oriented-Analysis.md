@@ -50,7 +50,12 @@
 | Generate a default picture from a string                          |               |
 
 ### Facility
-*_I did not write anything for this yet but I feel like this is a class we will need_*
+*rough draft*
+| Responsibilities                     | Collaborators |
+|--------------------------------------|---------------|
+| set account facility                 | System        |
+| get account facility                 | System        |
+
 
 ### Event
 | Responsibilities                                                                  | Collaborators |
