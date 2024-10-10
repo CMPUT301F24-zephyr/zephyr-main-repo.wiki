@@ -71,7 +71,8 @@
 ### Firebase
 | Responsibilities                          | Collaborators |
 |-------------------------------------------|---------------|
-| Add an event to the cloud                 | Organizer     |
-| Updates a current event from the cloud    | Organizer     |
-| Deletes an event from the cloud           | Organizer     |
-
+| Add an event to the cloud                 | Organizer/Sys |
+| Updates a current event from the cloud    | Organizer/Sys |
+| Deletes an event from the cloud           | Organizer/Sys |
+| Adds a user to an event database          | Organizer/Sys |
+| Deletes a user from an event database     | Organizer/Sys |
