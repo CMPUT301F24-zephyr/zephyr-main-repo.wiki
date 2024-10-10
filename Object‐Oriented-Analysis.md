@@ -67,3 +67,11 @@
 | Generate a QR code                   | System        |
 | Store QR codes                       | Event         |
 | Scan QR codes and display Event info |               |
+
+### Firebase
+| Responsibilities                          | Collaborators |
+|-------------------------------------------|---------------|
+| Add an event to the cloud                 | Organizer     |
+| Updates a current event from the cloud    | Organizer     |
+| Deletes an event from the cloud           | Organizer     |
+
