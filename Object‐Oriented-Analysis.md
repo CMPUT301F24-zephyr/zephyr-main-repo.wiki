@@ -76,3 +76,8 @@
 | Deletes an event from the cloud           | Organizer/Sys |
 | Adds a user to an event database          | Organizer/Sys |
 | Deletes a user from an event database     | Organizer/Sys |
+
+### Geolocation
+| Responsibilities                          | Collaborators |
+|-------------------------------------------|---------------|
+| Getter for location of user               | System        |
