@@ -17,7 +17,7 @@ This page is a record of our individual contributions to the project.
 
 ### Moe
 * Product Backlog organization
-* UI Mockups
+* CRC card formation
 
 ### Tejas
 * Product Backlog organization
