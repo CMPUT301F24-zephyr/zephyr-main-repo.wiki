@@ -57,6 +57,7 @@
 | getter and setter for facility hours of operation | Admin         |
 
 ### Event
+(side note: add a price attribute?) -moe
 | Responsibilities                                                                  | Collaborators |
 |-----------------------------------------------------------------------------------|---------------|
 | Store, get and set the event name, poster, and QR code                            | System        |
