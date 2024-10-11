@@ -6,7 +6,7 @@
 | Keeps track of which events the user has been chosen for.                                         | System         |
 | Keeps track of which events the user has not been chosen for.                                     | QRCode         |
 | Allows user to opt-in and opt-out of recieving notifications                                      |                |
-| Scan QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode) | |
+| Scan QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode)) | |
 
 ### Organizer
 | Responsibilities                                                                                           | Collaborators |
@@ -16,7 +16,7 @@
 | Create and manage facilities. | System |
 | Store list of facilities managed by an organizer. | QRCode                                                                 |
 | Store hash data of generated QR codes. | |
-| Generate QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode) | |
+| Generate QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode)) | |
 | View the waitlist of entrants for events, as well as their status (waiting, enrolled, pending, cancelled). |               |
 | Send notifications to entrants, specificy who is notified                                                  |               |
 | Can run lotteries (in [Event class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#event)) to choose a specified number of entrants from an event waitlist                          |               |
