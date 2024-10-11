@@ -5,7 +5,7 @@ This page is a record of our individual contributions to the project.
 * UI Mockups
 
 ### Eric
-* Story Board
+* Story Board together with UI Mockups
 
 ### Hana
 * Product Backlog organization
