@@ -50,11 +50,11 @@
 | Generate a default picture from a string                          |               |
 
 ### Facility
-| Responsibilities                      | Collaborators |
-|---------------------------------------|---------------|
-| getter and setter for facility name   | System        |
-| getter and setter for facility address| Events        |
-|                                       | Admin         |
+| Responsibilities                                  | Collaborators |
+|---------------------------------------------------|---------------|
+| getter and setter for facility name               | System        |
+| getter and setter for facility address            | Events        |
+| getter and setter for facility hours of operation | Admin         |
 
 ### Event
 | Responsibilities                                                                  | Collaborators |
