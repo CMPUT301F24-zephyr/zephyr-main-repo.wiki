@@ -54,7 +54,7 @@
 |---------------------------------------|---------------|
 | getter and setter for facility name   | System        |
 | getter and setter for facility address| Events        |
-
+|                                       | Admin         |
 
 ### Event
 | Responsibilities                                                                  | Collaborators |
