@@ -50,7 +50,10 @@
 | Generate a default picture from a string                          |               |
 
 ### Facility
-might need later
+| Responsibilities                      | Collaborators |
+|---------------------------------------|---------------|
+| getter and setter for facility name   | System        |
+| getter and setter for facility address| Events        |
 
 
 ### Event
@@ -73,10 +76,10 @@ might need later
 | Responsibilities                          | Collaborators |
 |-------------------------------------------|---------------|
 | Add an event to the cloud                 | System        |
-| Updates a current event from the cloud    | System        |
-| Deletes an event from the cloud           | System        |
-| Adds a user to an event database          | System        |
-| Deletes a user from an event database     | System        |
+| Updates a current event from the cloud    |               |
+| Deletes an event from the cloud           |               |
+| Adds a user to an event database          |               |
+| Deletes a user from an event database     |               |
 
 ### Geolocation
 | Responsibilities                          | Collaborators |
