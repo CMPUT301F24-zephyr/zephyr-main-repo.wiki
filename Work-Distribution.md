@@ -15,6 +15,7 @@ This page is a record of our individual contributions to the project.
 * Wiki basic design
 * Initial planning and refinements for Object-Oriented Analysis
 * CRC card formation
+* Product Backlog organiztion
 
 ### Moe
 * Product Backlog organization
