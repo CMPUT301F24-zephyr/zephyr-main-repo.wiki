@@ -13,7 +13,7 @@
 |------------------------------------------------------------------------------------------------------------|---------------|
 | Stores a list of the events created by an organizer.                                                       | Event         |
 | Create and update events.                                                                                  | Entrant       |
-| Create and manage facilities. | System |
+| Stores the facility. | System |
 | Store list of facilities managed by an organizer. | QRCode                                                                 |
 | Store hash data of generated QR codes. | |
 | Generate QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode)) | |
