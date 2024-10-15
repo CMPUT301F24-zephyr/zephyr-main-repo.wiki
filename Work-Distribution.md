@@ -2,7 +2,8 @@ This page is a record of our individual contributions to the project.
 # Part 2
 
 ### Aafiya
-* UI Mockups
+* UI Mockups 
+* Story Board
 
 ### Eric
 * Story Board together with UI Mockups
