@@ -16,7 +16,17 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis)
 * [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
 
+### Project Part 3 Deliverables:
+* [Code Base of Prototype](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo)
+* [Test Cases] - INCLUDE HERE: LINK TO FOLDER IN REPOSITORY WITH TEST CASES
+* [UML Diagram (Object-Oriented Design)]()
+* [Product Backlog and Sprint Assignment](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
+
 ### Other Useful Links:
-* [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 * [Class Rough Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Class-Rough-Planning)
+* [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 * [Project Part 2 -- Preparation](https://ualberta-cmput301.github.io/projects/project_part2.html)
+* [Project Part 3 -- Half-Way Checkpoint](https://ualberta-cmput301.github.io/projects/project_part3.html)
+* [Project Part 4 -- Final Checkpoint](https://ualberta-cmput301.github.io/projects/project_part4.html)
