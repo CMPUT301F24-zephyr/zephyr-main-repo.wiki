@@ -25,3 +25,18 @@ This page is a record of our individual contributions to the project.
 ### Tejas
 * Product Backlog organization
 * UI Mockups 
+
+# Part 3
+
+### Aafiya
+
+### Eric
+
+### Hana
+
+### Jonathan
+* Reprganization of Object-Oriented design to be more specific for implementation
+
+### Moe
+
+### Tejas
