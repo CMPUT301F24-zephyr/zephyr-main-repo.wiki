@@ -1,5 +1,5 @@
 ## Entrant
-# EntrantProfile
+### EntrantProfile
 | Responsibilities                                               | Collaborators |
 |----------------------------------------------------------------|---------------|
 | Stores entrant name (String), getter/setter                    | Pictures      |
@@ -8,11 +8,17 @@
 | Stores entrant location as an address (String), getter/setter  |               |
 | Stores path to entrant profile picture (String), getter/setter |               |
 
-# WaitlistManager
+### WaitlistManager
 
-# EntrantNotificationManager
+### EntrantNotificationManager
 
-# EntrantDBConnector
+### EntrantDBConnector
+| Responsibilities                                          | Collaborators      |
+|-----------------------------------------------------------|--------------------|
+| Add/delete users to Firebase database                     | FirebaseConnection |
+| Update user info in Firebase database                     |                    |
+| Update user waitlists in Firebase database                |                    |
+| Update user notification preferences in Firebase database |                    |
 
 | Responsibilities                                                                                  | Collaborators  |
 |---------------------------------------------------------------------------------------------------|----------------|
