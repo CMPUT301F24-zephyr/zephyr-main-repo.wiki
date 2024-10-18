@@ -38,16 +38,28 @@
 | Enable notifications (opt-in)                       |               |
 | Disable notifications (opt-out)                     |               |
 
+### EntrantGeolocation
+| Responsibilities                          | Collaborators |
+|-------------------------------------------|---------------|
+| OPTIONAL: get a user's location provided by their device | |
+
 ### EntrantDBConnector
 | Responsibilities                                          | Collaborators      |
 |-----------------------------------------------------------|--------------------|
-| Add/delete users to Firebase database                     | FirebaseConnection |
+| Add/delete users to Firebase database                     | FirebaseConnector  |
 | Update user info in Firebase database                     |                    |
 | Update user waitlists in Firebase database                |                    |
 | Update user notification preferences in Firebase database |                    |
 
 ### EntrantController
-
+| Responsibilities                                    | Collaborators              |
+|-----------------------------------------------------|----------------------------|
+| Connects other entrant classes in one place         | EntrantProfile             |
+| Call getter/setter methods of other entrant classes | EntrantWaitlistPending     |
+| Send updated information to EntrantDBConnector      | EntrantWaitlistAccepted    |
+| Identifies entrant device                           | EntrantWaitlistRejected    |
+|                                                     | EntrantNotificationManager |
+|                                                     | EntrantDBConnector         |
 
 | Responsibilities                                                                                  | Collaborators  |
 |---------------------------------------------------------------------------------------------------|----------------|
@@ -57,11 +69,6 @@
 | Keeps track of which events the user has not been chosen for                                     | QRCode         |
 | Allows user to opt-in and opt-out of recieving notifications                                      |                |
 | Scan QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode)) | |
-
-### Geolocation
-| Responsibilities                          | Collaborators |
-|-------------------------------------------|---------------|
-| OPTIONAL: get a user's location provided by their device | |
 
 ### Organizer
 | Responsibilities                                                                                           | Collaborators |
