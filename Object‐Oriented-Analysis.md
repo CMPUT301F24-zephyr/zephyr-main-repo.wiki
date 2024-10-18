@@ -11,9 +11,9 @@
 ### EntrantWaitlistPending
 | Responsibilities                                                    | Collaborators           |
 |---------------------------------------------------------------------|-------------------------|
-| Track waitlists entrant has joined (ArrayList)                      | EntrantWaitlistAccepted |
-| Add waitlists entrant has joined                                    | EntrantWaitlistRejected |
-| Remove waitlists entrant has been accepted/rejected/leaves from     | LotteryWaitlist         |
+| Track waitlists entrant has joined (ArrayList)                      | |
+| Add waitlists entrant has joined                                    | |
+| Remove waitlists entrant has been accepted/rejected/leaves from     |          |
 
 ### EntrantWaitlistAccepted
 | Responsibilities                                         | Collaborators |
