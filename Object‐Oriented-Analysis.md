@@ -139,7 +139,8 @@
 | Run the lottery                            | EventWaitlistManager     |
 | Track waitlists for event                  | EventLottery             |
 | Send event information to EventDBConnector | EventNotificationManager |
-|                                            | EventDBConnector         |
+| Generate the QR code for an event          | EventDBConnector         |
+| Send notifications using EventNotificationManager | QRCode            |
 
 # Organizer
 ### OrganizerData
@@ -154,9 +155,21 @@
 | Stores list of all events created by an organizer |               |
 | Add event                                         |               |
 | Remove event                                      |               |
+| Getters and setters | |
+
+### OrganizerDBConnector
+| Responsibilities                                          | Collaborators      |
+|-----------------------------------------------------------|--------------------|
+| Add/delete organizers to Firebase database                | FirebaseConnector  |
+| Update organizer info in Firebase database                |                    |
+| Update organizer event list in Firebase database          |                    |
 
 ### OrganizerManager
-                        |               |
+| Responsibilities                                   | Collaborators          |
+|----------------------------------------------------|------------------------|
+| Connects other organizer classes in one place      | OrganizerData          |
+| Send organizer information to OrganizerDBConnector | OrganizerCreatedEvents |
+|                                                    | OrganizerDBConnector   |
 
 ### Admin
 | Responsibilities                          | Collaborators |
