@@ -61,16 +61,7 @@
 |                                                     | EntrantNotificationManager |
 |                                                     | EntrantDBConnector         |
 
-| Responsibilities                                                                                  | Collaborators  |
-|---------------------------------------------------------------------------------------------------|----------------|
-| Stores and has getters/setters for user Name, Email, Phone number, location, and profile picture | Pictures       |
-| Keeps track of which waitlists the user is a part of                                             | Event          |
-| Keeps track of which events the user has been chosen for                                         | System         |
-| Keeps track of which events the user has not been chosen for                                     | QRCode         |
-| Allows user to opt-in and opt-out of recieving notifications                                      |                |
-| Scan QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode)) | |
-
-### Organizer
+# Organizer
 | Responsibilities                                                                                           | Collaborators |
 |------------------------------------------------------------------------------------------------------------|---------------|
 | Stores a list of the events created by an organizer                                                       | Event         |
@@ -104,12 +95,6 @@
 | Can add or delete items from above lists. | Firebase              |
 | Connects to and updates Firebase database |               |
 
-### Pictures
-| Responsibilities                                                  | Collaborators |
-|-------------------------------------------------------------------|---------------|
-| Store a user-input picture (i.e. event posters, profile pictures) | System        |
-| Generate a default picture from a string                          |               |
-
 ### Event
 | Responsibilities                                                                  | Collaborators |
 |-----------------------------------------------------------------------------------|---------------|
@@ -126,11 +111,28 @@
 | Store QR codes                       | Event         |
 | Scan QR codes and display Event info |               |
 
-## Firebase
+# Miscellaneous Classes
 ### FirebaseConnector
 | Responsibilities                          | Collaborators |
 |-------------------------------------------|---------------|
 | Connect to Firebase database | |
 | Navigate Firebase database using tags provided by DBConnector classes | |
 
+### QRGenerator
+| Responsibilities                                   | Collaborators |
+|----------------------------------------------------|---------------|
+| Generate a QR code for an event with a specific ID |               |
+| Return hash data for generated QR code             |               |
 
+### QRCode
+| Responsibilities                     | Collaborators |
+|--------------------------------------|---------------|
+| Generate a QR code for an event with a specific ID |               |
+| Scan a QR code                                     |               |
+| Return hash data for scanned or generated QR code  |               |
+
+### Pictures
+| Responsibilities                                                  | Collaborators |
+|-------------------------------------------------------------------|---------------|
+| Store a user-input picture (i.e. event posters, profile pictures) | System        |
+| Generate a default picture from a string                          |               |
