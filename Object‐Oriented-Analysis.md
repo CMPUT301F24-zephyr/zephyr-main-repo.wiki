@@ -67,6 +67,7 @@
 | Send entrant information to EntrantDBConnector      | EntrantNotificationManager |
 | Identifies entrant device                           | EntrantDBConnector         |
 | Update Event waitlists                              | EventWaitlistManager       |
+| Add Entrant to AdminProfileList | AdminProfileList |
 
 # Event
 ### EventData
@@ -141,6 +142,7 @@
 | Send event information to EventDBConnector | EventNotificationManager |
 | Generate the QR code for an event          | EventDBConnector         |
 | Send notifications using EventNotificationManager | QRCode            |
+| Add event to AdminEventList | AdminEventList |
 
 # Organizer
 ### OrganizerData
@@ -169,38 +171,42 @@
 |----------------------------------------------------|------------------------|
 | Connects other organizer classes in one place      | OrganizerData          |
 | Send organizer information to OrganizerDBConnector | OrganizerCreatedEvents |
-|                                                    | OrganizerDBConnector   |
+| Add organizer to AdminProfileList | OrganizerDBConnector   |
+| | AdminProfileList |
 
-### Admin
-| Responsibilities                          | Collaborators |
-|-------------------------------------------|---------------|
-| Remove events                             | Event         |
-| Remove profiles                           | Entrant       |
-| Remove images                             | Organizer     |
-| Remove hashed QR code data                | System              |
-| Browse events                             | Pictures |
-| Browse profiles                           | QRCode      |
-| Browse images                             |        |
-| Remove facilities that violate app policy |               |
+# Admin
+Note: We do not need an AdminManager class as admins can all delete/browse all app data, therefore we do not need to specify different admins. There only needs to be one "admin account" that every "admin device" uses.
+### AdminEventList
+| Responsibilities                   | Collaborators     |
+|------------------------------------|-------------------|
+| Stores a list of all events        | FirebaseConnector |
+| Add events                         |                   |
+| Remove events                      |                   |
+| Update events in Firebase database |                   |
 
-### System
-| Responsibilities                          | Collaborators |
-|-------------------------------------------|---------------|
-| Stores a list of all Events               | Event         |
-| Stores a list of all Organizers           | Organizer     |
-| Stores a list of all Entrants             | Entrant       |
-| Stores a list of all Pictures             | Pictures      |
-| Can add or delete items from above lists. | Firebase              |
-| Connects to and updates Firebase database |               |
+### AdminProfileList
+| Responsibilities                                        | Collaborators     |
+|---------------------------------------------------------|-------------------|
+| Stores a list of all Profiles (entrants and organizers) | FirebaseConnector |
+| Add profiles                                            |                   |
+| Remove profiles                                        |                   |
+| Update profiles in Firebase database                    |                   |
 
-### Event
-| Responsibilities                                                                  | Collaborators |
-|-----------------------------------------------------------------------------------|---------------|
-| Store, get and set the event name, poster, info/description (i.e. price and location) and QR code                            | System        |
-| Optionally store a maximum waitlist size                                          | Organizer     |
-| Store event waitlist, pending entrants, enrolled entrants, and cancelled entrants | Entrant       |
-| Run the lottery to select a specified number of entrants on the waitlist          | QRCode        |
-| Notify winners/losers of lottery                                                  | Pictures      |
+### AdminImageList
+| Responsibilities                   | Collaborators     |
+|------------------------------------|-------------------|
+| Stores a list of all images        | FirebaseConnector |
+| Add images                         |                   |
+| Remove images                      |                   |
+| Update images in Firebase database |                   |
+
+### AdminQRCodeList
+| Responsibilities                         | Collaborators     |
+|------------------------------------------|-------------------|
+| Stores a list of all Hashed QR code data | FirebaseConnector |
+| Add QR Codes                             |                   |
+| Remove QR Codes                          |                   |
+| Update QR codes in Firebase database     |                   |
 
 # Miscellaneous Classes
 ### FirebaseConnector
@@ -212,14 +218,14 @@
 ### QRCode
 | Responsibilities                     | Collaborators |
 |--------------------------------------|---------------|
-| Generate a QR code for an event with a specific ID |               |
-| Scan a QR code                                     |               |
-| Return hash data for scanned or generated QR code  |               |
+| Generate a QR code for an event with a specific ID | AdminQRCodeList |
+| Scan a QR code                                     |                 |
+| Return hash data for scanned or generated QR code  |                 |
+| Add QR Code hash data to AdminQRCodeList | |
 
 ### Pictures
-| Responsibilities                                                  | Collaborators |
-|-------------------------------------------------------------------|---------------|
-| Store a user-input picture (i.e. event posters, profile pictures) | System        |
-| Generate a default picture from a string                          |               |
-
-### AppStartChecks
+| Responsibilities                                                  | Collaborators  |
+|-------------------------------------------------------------------|----------------|
+| Store a user-input picture (i.e. event posters, profile pictures) | AdminImageList |
+| Generate a default picture from a string                          |                |
+| Add picture to AdminImageList | |
