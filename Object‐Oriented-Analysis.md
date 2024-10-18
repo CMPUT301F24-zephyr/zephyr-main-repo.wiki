@@ -1,16 +1,42 @@
-## Entrant
+# Entrant
 ### EntrantProfile
 | Responsibilities                                               | Collaborators |
 |----------------------------------------------------------------|---------------|
 | Stores entrant name (String), getter/setter                    | Pictures      |
-| Stores entrant email (String), getter/setter                   | Geolocation   |
+| Stores entrant email (String), getter/setter                   | EntrantGeolocation   |
 | Stores entrant phone number (String), getter/setter            |               |
 | Stores entrant location as an address (String), getter/setter  |               |
 | Stores path to entrant profile picture (String), getter/setter |               |
 
-### WaitlistManager
+### EntrantWaitlistPending
+| Responsibilities                                                    | Collaborators           |
+|---------------------------------------------------------------------|-------------------------|
+| Track waitlists entrant has joined (ArrayList)                      | EntrantWaitlistAccepted |
+| Add waitlists entrant has joined                                    | EntrantWaitlistRejected |
+| Remove waitlists entrant has been accepted/rejected/leaves from     | LotteryWaitlist         |
+| Update EntrantWaitlistAccepted or EntrantWaitlistRejected if needed |                         |
+| Entrant can only accept/reject an event if they are chosen in lottery |                       |
+
+### EntrantWaitlistAccepted
+| Responsibilities                                         | Collaborators |
+|----------------------------------------------------------|---------------|
+| Track waitlists entrant has been accepted to (ArrayList) |               |
+| Add waitlists entrant has been accepted to               |               |
+| Remove waitlists                                         |               |
+
+### EntrantWaitlistRejected
+| Responsibilities                                         | Collaborators |
+|----------------------------------------------------------|---------------|
+| Track waitlists entrant has been rejected from (ArrayList) |               |
+| Add waitlists entrant has been rejected from               |               |
+| Remove waitlists                                           |               |
 
 ### EntrantNotificationManager
+| Responsibilities                                    | Collaborators |
+|-----------------------------------------------------|---------------|
+| Track if user has notifications enabled or disabled |               |
+| Enable notifications (opt-in)                       |               |
+| Disable notifications (opt-out)                     |               |
 
 ### EntrantDBConnector
 | Responsibilities                                          | Collaborators      |
@@ -19,6 +45,9 @@
 | Update user info in Firebase database                     |                    |
 | Update user waitlists in Firebase database                |                    |
 | Update user notification preferences in Firebase database |                    |
+
+### EntrantController
+
 
 | Responsibilities                                                                                  | Collaborators  |
 |---------------------------------------------------------------------------------------------------|----------------|
