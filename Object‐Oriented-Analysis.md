@@ -1,4 +1,19 @@
-### Entrant
+## Entrant
+# EntrantProfile
+| Responsibilities                                               | Collaborators |
+|----------------------------------------------------------------|---------------|
+| Stores entrant name (String), getter/setter                    | Pictures      |
+| Stores entrant email (String), getter/setter                   | Geolocation   |
+| Stores entrant phone number (String), getter/setter            |               |
+| Stores entrant location as an address (String), getter/setter  |               |
+| Stores path to entrant profile picture (String), getter/setter |               |
+
+# WaitlistManager
+
+# EntrantNotificationManager
+
+# EntrantDBConnector
+
 | Responsibilities                                                                                  | Collaborators  |
 |---------------------------------------------------------------------------------------------------|----------------|
 | Stores and has getters/setters for user Name, Email, Phone number, location, and profile picture | Pictures       |
@@ -7,6 +22,11 @@
 | Keeps track of which events the user has not been chosen for                                     | QRCode         |
 | Allows user to opt-in and opt-out of recieving notifications                                      |                |
 | Scan QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode)) | |
+
+### Geolocation
+| Responsibilities                          | Collaborators |
+|-------------------------------------------|---------------|
+| OPTIONAL: get a user's location provided by their device | |
 
 ### Organizer
 | Responsibilities                                                                                           | Collaborators |
@@ -64,14 +84,11 @@
 | Store QR codes                       | Event         |
 | Scan QR codes and display Event info |               |
 
-### Firebase
+## Firebase
+### FirebaseConnector
 | Responsibilities                          | Collaborators |
 |-------------------------------------------|---------------|
-| Uploads events/organizers/entrants/pictures to the Firebase cloud database | System        |
-| Updates an event/organizer/entrant/picture on the cloud    |               |
-| Deletes an event/organizer/entrant/picture from the cloud           |               |
+| Connect to Firebase database | |
+| Navigate Firebase database using tags provided by DBConnector classes | |
 
-### Geolocation
-| Responsibilities                          | Collaborators |
-|-------------------------------------------|---------------|
-| OPTIONAL: get a user's location provided by their device | Entrant |
+
