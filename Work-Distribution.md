@@ -35,6 +35,7 @@ This page is a record of our individual contributions to the project.
 
 ### Jonathan
 * Reprganization of Object-Oriented design to be more specific for implementation
+* Updated wiki for part 3
 
 ### Moe
 
