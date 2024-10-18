@@ -38,11 +38,13 @@
 | Entrant can only accept/reject an event if they are chosen in lottery                  |                         |
 
 ### EntrantNotificationManager
-| Responsibilities                                    | Collaborators |
-|-----------------------------------------------------|---------------|
-| Track if user has notifications enabled or disabled |               |
-| Enable notifications (opt-in)                       |               |
-| Disable notifications (opt-out)                     |               |
+| Responsibilities                                       | Collaborators |
+|--------------------------------------------------------|---------------|
+| Track if entrant has notifications enabled or disabled |               |
+| Stores notifications sent to entrant                   |               |
+| Add/remove notifications to stored list                |               |
+| Enable notifications (opt-in)                          |               |
+| Disable notifications (opt-out) (does not block event chosen notifications) |               |
 
 ### EntrantGeolocation
 | Responsibilities                          | Collaborators |
@@ -62,24 +64,11 @@
 |-----------------------------------------------------|----------------------------|
 | Connects other entrant classes in one place         | EntrantProfile             |
 | Call getter/setter methods of other entrant/some event classes | EntrantWaitlistManager     |
-| Send updated information to EntrantDBConnector      | EntrantNotificationManager |
+| Send entrant information to EntrantDBConnector      | EntrantNotificationManager |
 | Identifies entrant device                           | EntrantDBConnector         |
 | Update Event waitlists                              | EventWaitlistManager       |
 
-# Organizer/Event
-### OrganizerData
-| Responsibilities                               | Collaborators |
-|------------------------------------------------|---------------|
-| Stores the organizer's facility, getter/setter |               |
-| Stores the organizer's QR code hash data       |               |
-
-### OrganizerCreatedEvents
-| Responsibilities                                  | Collaborators |
-|---------------------------------------------------|---------------|
-| Stores list of all events created by an organizer |               |
-| Add event                                         |               |
-| Remove event                                      |               |
-
+# Event
 ### EventData
 | Responsibilities                                            | Collaborators |
 |-------------------------------------------------------------|---------------|
@@ -122,19 +111,52 @@
 | Ensures sum of pending, chosen, accepted, and rejected waitlists is less than max size | EventWaitlistChosen   |
 | Call getter/setter methods of other EventWaitlist classes                              |                       |
 
-### EventController
+### EventNotificationManager
+| Responsibilities                                 | Collaborators  |
+|--------------------------------------------------|----------------|
+| Notify all pending entrants on waiting list      | EntrantManager |
+| Notify all chosen entrants                       |                |
+| Notify all cancelled entrants                    |                |
+| Notify all accepted entrants                     |                |
+
+### EventLottery
+| Responsibilities                                                                              | Collaborators        |
+|-----------------------------------------------------------------------------------------------|----------------------|
+| Randomly select specified number of entrants from EventPendingWaitlist to be chosen for event | EventWaitlistManager |
+| Remove chosen entrants from pending list and add to chosen list                               |                      |
+
+### EventDBConnector
+| Responsibilities                                          | Collaborators      |
+|-----------------------------------------------------------|--------------------|
+| Add/delete events to Firebase database                    | FirebaseConnector  |
+| Update event info in Firebase database                    |                    |
+| Update event waitlists in Firebase database               |                    |
+
+### EventManager
+| Responsibilities                           | Collaborators            |
+|--------------------------------------------|--------------------------|
+| Connects other event classes in one place  | EventData                |
+| Run the lottery                            | EventWaitlistManager     |
+| Track waitlists for event                  | EventLottery             |
+| Send event information to EventDBConnector | EventNotificationManager |
+|                                            | EventDBConnector         |
+
+# Organizer
+### OrganizerData
+| Responsibilities                               | Collaborators |
+|------------------------------------------------|---------------|
+| Stores the organizer's facility, getter/setter |               |
+| Stores the organizer's QR code hash data       |               |
+
+### OrganizerCreatedEvents
+| Responsibilities                                  | Collaborators |
+|---------------------------------------------------|---------------|
+| Stores list of all events created by an organizer |               |
+| Add event                                         |               |
+| Remove event                                      |               |
 
 ### OrganizerManager
-| Responsibilities                                                                                           | Collaborators |
-|------------------------------------------------------------------------------------------------------------|---------------|
-| Stores a list of the events created by an organizer                                                       | Event         |
-| Create and update events                                                                                  | Entrant       |
-| Stores the organizer's facility                                                                           | System |
-| Store hash data of generated QR codes                                                                     | QRCode |
-| Generate QR codes (using [QRCode class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#qrcode)) | |
-| View the waitlist of entrants for events, as well as their status (waiting, enrolled, pending, cancelled) |               |
-| Send notifications to entrants, specificy who is notified                                                  |               |
-| Can run lotteries (in [Event class](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Object%E2%80%90Oriented-Analysis/#event)) to choose a specified number of entrants from an event waitlist                          |               |
+                        |               |
 
 ### Admin
 | Responsibilities                          | Collaborators |
