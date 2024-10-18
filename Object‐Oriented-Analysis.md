@@ -61,9 +61,10 @@
 | Responsibilities                                    | Collaborators              |
 |-----------------------------------------------------|----------------------------|
 | Connects other entrant classes in one place         | EntrantProfile             |
-| Call getter/setter methods of other entrant classes | EntrantWaitlistManager     |
+| Call getter/setter methods of other entrant/some event classes | EntrantWaitlistManager     |
 | Send updated information to EntrantDBConnector      | EntrantNotificationManager |
 | Identifies entrant device                           | EntrantDBConnector         |
+| Update Event waitlists                              | EventWaitlistManager       |
 
 # Organizer/Event
 ### OrganizerData
@@ -87,20 +88,39 @@
 | Stores path to event poster picture (String), getter/setter |               |
 
 ### EventWaitlistPending
+| Responsibilities                                  | Collaborators |
+|---------------------------------------------------|---------------|
+| Track all entrants on waitlist for event          |               |
+| Add entrants who are interested in the event      |               |
+| Remove entrants who leave the waitlist/are chosen |               |
 
 ### EventWaitlistAccepted
+| Responsibilities                           | Collaborators |
+|--------------------------------------------|---------------|
+| Track all chosen entrants who accept event |               |
+| Add entrants who accept event              |               |
 
 ### EventWaitlistRejected
+| Responsibilities                           | Collaborators |
+|--------------------------------------------|---------------|
+| Track all chosen entrants who reject event |               |
+| Add entrants who reject event              |               |
 
 ### EventWaitlistChosen
+| Responsibilities                         | Collaborators |
+|------------------------------------------|---------------|
+| Track all entrants chosen for event      |               |
+| Add chosen entrants                      |               |
+| Remove chosen entrants who accept/reject |               |
 
 ### EventWaitlistManager
 | Responsibilities                                                                       | Collaborators         |
 |----------------------------------------------------------------------------------------|-----------------------|
 | Connects event waitlist classes in one place                                           | EventWaitlistPending  |
 | Optionally stores a maximum waitlist size                                              | EventWaitlistAccepted |
-| Ensures sum of pending, chosen, accepted, and rejected waitlists is less than max size | EventWaitlistRejected |
-| Call getter/setter methods of other EventWaitlist classes                              | EventWaitlistChosen   |
+| Track total sum of event waitlist sizes                                                | EventWaitlistRejected |
+| Ensures sum of pending, chosen, accepted, and rejected waitlists is less than max size | EventWaitlistChosen   |
+| Call getter/setter methods of other EventWaitlist classes                              |                       |
 
 ### EventController
 
