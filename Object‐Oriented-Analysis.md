@@ -14,8 +14,6 @@
 | Track waitlists entrant has joined (ArrayList)                      | EntrantWaitlistAccepted |
 | Add waitlists entrant has joined                                    | EntrantWaitlistRejected |
 | Remove waitlists entrant has been accepted/rejected/leaves from     | LotteryWaitlist         |
-| Update EntrantWaitlistAccepted or EntrantWaitlistRejected if needed |                         |
-| Entrant can only accept/reject an event if they are chosen in lottery |                       |
 
 ### EntrantWaitlistAccepted
 | Responsibilities                                         | Collaborators |
@@ -30,6 +28,14 @@
 | Track waitlists entrant has been rejected from (ArrayList) |               |
 | Add waitlists entrant has been rejected from               |               |
 | Remove waitlists                                           |               |
+
+### EntrantWaitlistManager
+| Responsibilities                                                                       | Collaborators           |
+|----------------------------------------------------------------------------------------|-------------------------|
+| Connects entrant waitlist classes in one place                                         | EntrantWaitlistPending  |
+| Call getter/setter methods of other EntrantWaitlist classes                            | EntrantWaitlistAccepted |
+| Update EntrantWaitlistAccepted or EntrantWaitlistRejected if needed                    | EntrantWaitlistRejected |
+| Entrant can only accept/reject an event if they are chosen in lottery                  |                         |
 
 ### EntrantNotificationManager
 | Responsibilities                                    | Collaborators |
@@ -51,17 +57,15 @@
 | Update user waitlists in Firebase database                |                    |
 | Update user notification preferences in Firebase database |                    |
 
-### EntrantController
+### EntrantManager
 | Responsibilities                                    | Collaborators              |
 |-----------------------------------------------------|----------------------------|
 | Connects other entrant classes in one place         | EntrantProfile             |
-| Call getter/setter methods of other entrant classes | EntrantWaitlistPending     |
-| Send updated information to EntrantDBConnector      | EntrantWaitlistAccepted    |
-| Identifies entrant device                           | EntrantWaitlistRejected    |
-|                                                     | EntrantNotificationManager |
-|                                                     | EntrantDBConnector         |
+| Call getter/setter methods of other entrant classes | EntrantWaitlistManager     |
+| Send updated information to EntrantDBConnector      | EntrantNotificationManager |
+| Identifies entrant device                           | EntrantDBConnector         |
 
-# Organizer
+# Organizer/Event
 ### OrganizerData
 | Responsibilities                               | Collaborators |
 |------------------------------------------------|---------------|
@@ -69,8 +73,38 @@
 | Stores the organizer's QR code hash data       |               |
 
 ### OrganizerCreatedEvents
+| Responsibilities                                  | Collaborators |
+|---------------------------------------------------|---------------|
+| Stores list of all events created by an organizer |               |
+| Add event                                         |               |
+| Remove event                                      |               |
 
-### OrganizerController
+### EventData
+| Responsibilities                                            | Collaborators |
+|-------------------------------------------------------------|---------------|
+| Stores event name (String), getter/setter                   | Pictures      |
+| Stores event description (String), getter/setter            |               |
+| Stores path to event poster picture (String), getter/setter |               |
+
+### EventWaitlistPending
+
+### EventWaitlistAccepted
+
+### EventWaitlistRejected
+
+### EventWaitlistChosen
+
+### EventWaitlistManager
+| Responsibilities                                                                       | Collaborators         |
+|----------------------------------------------------------------------------------------|-----------------------|
+| Connects event waitlist classes in one place                                           | EventWaitlistPending  |
+| Optionally stores a maximum waitlist size                                              | EventWaitlistAccepted |
+| Ensures sum of pending, chosen, accepted, and rejected waitlists is less than max size | EventWaitlistRejected |
+| Call getter/setter methods of other EventWaitlist classes                              | EventWaitlistChosen   |
+
+### EventController
+
+### OrganizerManager
 | Responsibilities                                                                                           | Collaborators |
 |------------------------------------------------------------------------------------------------------------|---------------|
 | Stores a list of the events created by an organizer                                                       | Event         |
