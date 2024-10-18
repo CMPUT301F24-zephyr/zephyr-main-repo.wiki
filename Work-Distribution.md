@@ -1,6 +1,5 @@
 This page is a record of our individual contributions to the project.
 # Part 2
-
 ### Aafiya
 * UI Mockups 
 * Story Board
@@ -26,8 +25,8 @@ This page is a record of our individual contributions to the project.
 * Product Backlog organization
 * UI Mockups 
 
-# Part 3
 
+# Part 3
 ### Aafiya
 
 ### Eric
