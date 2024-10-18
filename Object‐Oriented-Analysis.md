@@ -62,6 +62,15 @@
 |                                                     | EntrantDBConnector         |
 
 # Organizer
+### OrganizerData
+| Responsibilities                               | Collaborators |
+|------------------------------------------------|---------------|
+| Stores the organizer's facility, getter/setter |               |
+| Stores the organizer's QR code hash data       |               |
+
+### OrganizerCreatedEvents
+
+### OrganizerController
 | Responsibilities                                                                                           | Collaborators |
 |------------------------------------------------------------------------------------------------------------|---------------|
 | Stores a list of the events created by an organizer                                                       | Event         |
@@ -104,25 +113,12 @@
 | Run the lottery to select a specified number of entrants on the waitlist          | QRCode        |
 | Notify winners/losers of lottery                                                  | Pictures      |
 
-### QRCode
-| Responsibilities                     | Collaborators |
-|--------------------------------------|---------------|
-| Generate a QR code                   | System        |
-| Store QR codes                       | Event         |
-| Scan QR codes and display Event info |               |
-
 # Miscellaneous Classes
 ### FirebaseConnector
 | Responsibilities                          | Collaborators |
 |-------------------------------------------|---------------|
 | Connect to Firebase database | |
 | Navigate Firebase database using tags provided by DBConnector classes | |
-
-### QRGenerator
-| Responsibilities                                   | Collaborators |
-|----------------------------------------------------|---------------|
-| Generate a QR code for an event with a specific ID |               |
-| Return hash data for generated QR code             |               |
 
 ### QRCode
 | Responsibilities                     | Collaborators |
@@ -136,3 +132,5 @@
 |-------------------------------------------------------------------|---------------|
 | Store a user-input picture (i.e. event posters, profile pictures) | System        |
 | Generate a default picture from a string                          |               |
+
+### AppStartChecks
