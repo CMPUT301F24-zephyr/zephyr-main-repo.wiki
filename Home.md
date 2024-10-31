@@ -30,3 +30,4 @@
 * [Project Part 2 -- Preparation](https://ualberta-cmput301.github.io/projects/project_part2.html)
 * [Project Part 3 -- Half-Way Checkpoint](https://ualberta-cmput301.github.io/projects/project_part3.html)
 * [Project Part 4 -- Final Checkpoint](https://ualberta-cmput301.github.io/projects/project_part4.html)
+* [Code References Used](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Code-References)
