@@ -28,6 +28,7 @@ This page is a record of our individual contributions to the project.
 
 # Part 3
 ### Aafiya
+* QR code scanning implementation for entrants 
 
 ### Eric
 
