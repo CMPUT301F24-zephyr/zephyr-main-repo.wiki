@@ -1,0 +1,24 @@
+# Code References
+
+This is a list of all external references used in our java code for the project.
+
+## Entrant
+### EntrantDBconnector
+https://firebase.google.com/docs/database/android/read-and-write#java
+https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html
+
+
+### Entrant Profile
+https://stackoverflow.com/questions/2785485/is-there-a-unique-android-device-id/2785493#2785493
+
+
+### EntrantManager
+Lambda expressions; lab 5
+QR CODE
+Qr code: 
+https://www.geeksforgeeks.org/how-to-generate-qr-code-in-android/
+https://github.com/journeyapps/zxing-android-embedded
+Getting device id: https://www.geeksforgeeks.org/how-to-fetch-device-id-in-android-programmatically/
+Qr code (camera): https://reintech.io/blog/implementing-android-app-qr-code-scanner
+https://zxing.github.io/zxing/apidocs/com/google/zxing/integration/android/IntentIntegrator.html
+
