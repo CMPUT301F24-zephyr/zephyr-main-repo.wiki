@@ -41,3 +41,6 @@ This page is a record of our individual contributions to the project.
 ### Moe
 
 ### Tejas
+* Adding and implementing Firebase
+* Added Base Entrant and Event classes
+* Added Functionality to add and remove entrants from Firebase
