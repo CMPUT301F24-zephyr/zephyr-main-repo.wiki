@@ -7,14 +7,13 @@ This is a list of all external references used in our java code for the project.
 https://firebase.google.com/docs/database/android/read-and-write#java
 https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html
 
-
 ### Entrant Profile
 https://stackoverflow.com/questions/2785485/is-there-a-unique-android-device-id/2785493#2785493
 
-
 ### EntrantManager
 Lambda expressions; lab 5
-QR CODE
+
+### QR CODE
 Qr code: 
 https://www.geeksforgeeks.org/how-to-generate-qr-code-in-android/
 https://github.com/journeyapps/zxing-android-embedded
