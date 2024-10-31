@@ -33,6 +33,8 @@ This page is a record of our individual contributions to the project.
 ### Eric
 
 ### Hana
+* Adding class to manage opting in and out of notifications 
+* Implementing Entrant profile
 
 ### Jonathan
 * Reprganization of Object-Oriented design to be more specific for implementation
