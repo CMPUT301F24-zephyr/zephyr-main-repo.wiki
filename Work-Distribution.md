@@ -44,10 +44,11 @@ This page is a record of our individual contributions to the project.
 * New Event nav tab for listing events
 * OrganizerCreateEventFragment (90% cpmpleted, need to add buttonListener for 'Cancel' and add functionality to back button)
 * Organizer can now hash QR codes to Firebase
+* Added Dialog for entering facility info prior to creating first event
 * FirstTimeUserFragment class with logic in MainActivity to either show/hide welcome screen for new users
 * Event.java
 * EventsFragment+ViewModel
-* Wired Device/UUID to MainActivityViewModel
+* Wired Device/UUID to MainActivityViewModel for full app data transferring (deviceID for DB related information)
 * QRGenerator class with full functionality
 * FirebaseConnector class with the following methods -> addEventToDB,addFacilityToDB,checkIfDeviceExists,storeQRCodeEventID
 * DB testing for above methods (they work)
