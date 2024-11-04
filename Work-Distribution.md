@@ -41,13 +41,12 @@ This page is a record of our individual contributions to the project.
 * Updated wiki for part 3
 
 ### Moe
-* New Event nav tab for listing events
+* New Event nav tab for listing events // EventsFragment+ViewMode
 * OrganizerCreateEventFragment (90% cpmpleted, need to add buttonListener for 'Cancel' and add functionality to back button)
 * Organizer can now hash QR codes to Firebase
 * Added Dialog for entering facility info prior to creating first event
 * FirstTimeUserFragment class with logic in MainActivity to either show/hide welcome screen for new users
-* Event.java
-* EventsFragment+ViewModel
+* Event.java + Facility.java skeleton classes
 * QRGenerator class with full functionality
 * Updated firebaseconnector data structure for querying
 
