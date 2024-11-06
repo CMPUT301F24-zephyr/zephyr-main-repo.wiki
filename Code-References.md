@@ -21,3 +21,6 @@ Getting device id: https://www.geeksforgeeks.org/how-to-fetch-device-id-in-andro
 Qr code (camera): https://reintech.io/blog/implementing-android-app-qr-code-scanner
 https://zxing.github.io/zxing/apidocs/com/google/zxing/integration/android/IntentIntegrator.html
 
+### Organizer Event List Array Adapter
+https://github.com/codepath/android_guides/wiki/using-an-arrayadapter-with-listview
+
