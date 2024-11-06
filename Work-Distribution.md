@@ -39,6 +39,8 @@ This page is a record of our individual contributions to the project.
 ### Jonathan
 * Reprganization of Object-Oriented design to be more specific for implementation
 * Updated wiki for part 3
+* XML creation for Organizer pages to match UI mockups
+* Using Moe's code as reference, implementing organizer "View Hashed QR Codes/Events" and Event entrant waitlist status (IN PROGRESS)
 
 ### Moe
 * New Event nav tab for listing events // EventsFragment+ViewMode
@@ -49,7 +51,6 @@ This page is a record of our individual contributions to the project.
 * Event.java + Facility.java skeleton classes
 * QRGenerator class with full functionality
 * Updated firebaseconnector data structure for querying
-
 
 ### Tejas
 * Adding and implementing Firebase
