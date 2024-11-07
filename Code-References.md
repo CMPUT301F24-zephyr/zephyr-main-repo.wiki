@@ -24,3 +24,14 @@ https://zxing.github.io/zxing/apidocs/com/google/zxing/integration/android/Inten
 ### Organizer Event List Array Adapter
 https://github.com/codepath/android_guides/wiki/using-an-arrayadapter-with-listview
 
+### QR Generator reference
+https://www.youtube.com/watch?v=bg0AOzV4Nl4
+https://github.com/journeyapps/zxing-android-embedded
+
+### Firebase DocReference
+- Lab5
+- https://firebase.google.com/docs/reference/js/v8/firebase.firestore.DocumentReference
+
+### ArrayAdapter
+- Lab5
+
