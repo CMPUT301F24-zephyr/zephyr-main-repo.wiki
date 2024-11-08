@@ -63,5 +63,9 @@ This page is a record of our individual contributions to the project.
 
 ### Tejas
 * Adding and implementing Firebase
-* Added Base Entrant and Event classes
+* Added Entrant and Event classes
+* Added functionality to add entrant to different waitlists when provided with the appropriate entrant and event objects
 * Added Functionality to add and remove entrants from Firebase
+* Making xml files for entrant homescreen and entrant event list
+* Worked on backend implementation of fragments 
+* Adding docstrings
