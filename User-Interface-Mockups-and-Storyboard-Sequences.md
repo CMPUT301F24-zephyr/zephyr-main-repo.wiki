@@ -40,5 +40,5 @@
 ![image](https://github.com/user-attachments/assets/5707f56f-180d-48ff-bb21-a513e9010b7c)
 
 ## Full Storyboard View
-# If the storyboard segments above are too difficult to read, here is the full storyboard sequence. You should be able to zoom in to read any text clearly on this image, or download the image if necessary.
+### If the storyboard segments above are too difficult to read, here is the full storyboard sequence. You should be able to zoom in to read any text clearly on this image, or download the image if necessary.
 ![zephyr](https://github.com/user-attachments/assets/09ae0e84-c0cd-4692-ac44-63a56595125d)
