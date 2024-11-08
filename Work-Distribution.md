@@ -57,9 +57,13 @@ This page is a record of our individual contributions to the project.
 * Organizer can now hash QR codes to Firebase
 * Added Dialog for entering facility info prior to creating first event
 * FirstTimeUserFragment class with logic in MainActivity to either show/hide welcome screen for new users
-* Event.java + Facility.java skeleton classes
+* Event + Facility classes with their attributes/methods
 * QRGenerator class with full functionality
 * Updated firebaseconnector data structure for querying
+* Add a Organizer profile page tab for organizer view
+* Organizer-side UML diagram
+* Finished Instrumental testing for testCreateFacility, testNavigationBetweenNavTabs, OrganizerCreateEvent UI to ensure TextViews work, checkFirstTimeUserFragment to see if it pops up for first time users
+* Finished JUnit testing for setFacilityTest, getOrgProfileUserIDTest, getOrgProfileFacilityTest
 
 ### Tejas
 * Adding and implementing Firebase
