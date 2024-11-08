@@ -35,6 +35,7 @@ This page is a record of our individual contributions to the project.
 * Entrant Home buttons 
 * Entrant navigation added onto organizer navigation
 * View Models for Profile
+* CURRENTLY: trying to set up seperate nav bars and back button functionality
 
 ### Eric
 
