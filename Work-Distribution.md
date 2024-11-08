@@ -28,13 +28,14 @@ This page is a record of our individual contributions to the project.
 
 # Part 3
 ### Aafiya
-* QR code scanning implementation for entrants
+* Not tested: QR code scanning implementation for entrants
 * Viewing Event details from firebase for entrants after passing in an EventID
 * Updated Entrant and Firebase DBs for methods needed
-* Creating and updating user profile (does this count a sign up?)
+* Creating and updating user profile
 * Entrant Home buttons 
 * Entrant navigation added onto organizer navigation
 * View Models for Profile
+* UML
 * CURRENTLY: trying to set up seperate nav bars and back button functionality
 
 ### Eric
