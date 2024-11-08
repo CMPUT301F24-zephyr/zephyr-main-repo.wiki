@@ -6,10 +6,6 @@
 ![image](https://github.com/user-attachments/assets/c16f8e19-84d2-488f-b030-fbf6778dd024)
 ![image](https://github.com/user-attachments/assets/cd46b6dd-e87e-4622-ad04-6106ec05184e)
 
-
-
-
-
 ## Organizer:
 ![organizer1](https://github.com/user-attachments/assets/8df1612a-9a19-4dba-98b1-724fad7a1fc5)
 ![organizer2](https://github.com/user-attachments/assets/e2e6bc0c-765f-4a89-a24c-0fa48e866163)
@@ -23,8 +19,6 @@
 ![Admin1](https://github.com/user-attachments/assets/8dfb8373-c7e4-4636-88bd-5493aecff82d)
 ![Admin2](https://github.com/user-attachments/assets/80cee63c-9b36-4af7-a2ad-9974a3216dc1)
 ![Admin3](https://github.com/user-attachments/assets/4da6b3fd-7ff9-44b1-b348-17508c589dde)
-
-
 
 ## Storyboard Sequences:
 
