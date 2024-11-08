@@ -23,7 +23,7 @@
 * [Product Backlog and Sprint Assignment](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
-* [JavaDoc documentation]PUT LINK TO JAVADOC HERE AFTER GENERATING
+* [JavaDoc documentation] PUT JAVADOC LINK IN REPO HERE IN BRACKETS
 
 ### Other Useful Links:
 * [Class Rough Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Class-Rough-Planning)
