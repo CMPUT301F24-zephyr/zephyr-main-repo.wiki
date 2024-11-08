@@ -53,7 +53,7 @@ This page is a record of our individual contributions to the project.
 
 ### Moe
 * New Event nav tab for listing events // EventsFragment+ViewMode
-* OrganizerCreateEventFragment (90% cpmpleted, need to add buttonListener for 'Cancel' and add functionality to back button)
+* OrganizerCreateEventFragment (90% cpmpleted, just need to implement eventPoster)
 * Organizer can now hash QR codes to Firebase
 * Added Dialog for entering facility info prior to creating first event
 * FirstTimeUserFragment class with logic in MainActivity to either show/hide welcome screen for new users
@@ -62,6 +62,7 @@ This page is a record of our individual contributions to the project.
 * Updated firebaseconnector data structure for querying
 * Add a Organizer profile page tab for organizer view
 * Organizer-side UML diagram
+* Backend setup for organizer side and switching between nav tabs
 * Finished Instrumental testing for testCreateFacility, testNavigationBetweenNavTabs, OrganizerCreateEvent UI to ensure TextViews work, checkFirstTimeUserFragment to see if it pops up for first time users
 * Finished JUnit testing for setFacilityTest, getOrgProfileUserIDTest, getOrgProfileFacilityTest
 
