@@ -25,6 +25,20 @@
 ![Admin2](https://github.com/user-attachments/assets/80cee63c-9b36-4af7-a2ad-9974a3216dc1)
 ![Admin3](https://github.com/user-attachments/assets/4da6b3fd-7ff9-44b1-b348-17508c589dde)
 
-## Storyboard Sequences:
+# Storyboard Sequences:
+![image](https://github.com/user-attachments/assets/61fb763b-36b4-4f7e-8bb1-af99c7ef36a6)
+![image](https://github.com/user-attachments/assets/75ec1a65-68d9-4c45-8452-bf5a0ca0d59f)
+![image](https://github.com/user-attachments/assets/aa9ebfb3-837e-4f91-8b9c-6658cd5d4afc)
+![image](https://github.com/user-attachments/assets/4e449b6f-9beb-43b7-8dc2-f7132a7013a4)
+![image](https://github.com/user-attachments/assets/6a2f7ecf-ce8b-460a-8fec-48d36bdc7d59)
+![image](https://github.com/user-attachments/assets/9b99fa6f-ee65-4279-ab75-c3d5d8db9456)
+![image](https://github.com/user-attachments/assets/3bf30a7d-2c6f-400d-87ab-29a7f82919eb)
+![image](https://github.com/user-attachments/assets/663cea05-a64f-47ec-81c9-87cf43eb75c8)
+![image](https://github.com/user-attachments/assets/16ecc9eb-463b-48df-bc1f-a2971e8681f4)
+![image](https://github.com/user-attachments/assets/461f7bc3-0408-4017-91ae-12b82f0636db)
+![image](https://github.com/user-attachments/assets/87031f61-be2a-487d-ab0d-8a925586060f)
+![image](https://github.com/user-attachments/assets/5707f56f-180d-48ff-bb21-a513e9010b7c)
 
-![Storyboard](https://github.com/user-attachments/assets/114029c5-3a7f-4c0a-8e58-53f1004afaff)
+## Full Storyboard View
+# If the storyboard segments above are too difficult to read, here is the full storyboard sequence. You should be able to zoom in to read any text clearly on this image, or download the image if necessary.
+![zephyr](https://github.com/user-attachments/assets/09ae0e84-c0cd-4692-ac44-63a56595125d)
