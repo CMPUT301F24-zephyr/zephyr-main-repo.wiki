@@ -1,5 +1,8 @@
 # Mockups:
 ## Entrant:
+![First Time Login](https://github.com/user-attachments/assets/47b6ff60-9d73-4da1-a83e-df0304585d2c)
+
+
 
 ## Organizer:
 ![organizer1](https://github.com/user-attachments/assets/8df1612a-9a19-4dba-98b1-724fad7a1fc5)
