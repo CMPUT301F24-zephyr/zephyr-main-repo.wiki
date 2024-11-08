@@ -47,6 +47,7 @@ This page is a record of our individual contributions to the project.
 * Reprganization of Object-Oriented design to be more specific for implementation
 * Updated wiki for part 3
 * XML creation for Organizer pages to match UI mockups
+* Created docsctrings for most classes and methods related to UI and Organizer
 * Using Moe's code as reference, implementing organizer "View Hashed QR Codes/Events" and Event entrant waitlist status (IN PROGRESS)
 
 ### Moe
