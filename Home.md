@@ -18,7 +18,7 @@
 
 ### Project Part 3 Deliverables:
 * [Code Base of Prototype](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo)
-* [Test Cases] - INCLUDE HERE: LINK TO FOLDER IN REPOSITORY WITH TEST CASES
+* [Test Cases - View the test files in these folders!](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/tree/main/app/src)
 * [UML Diagram (Object-Oriented Design)](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/UML-Diagram-(Object%E2%80%90Oriented-Design))
 * [Product Backlog and Sprint Assignment](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
