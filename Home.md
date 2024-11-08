@@ -24,6 +24,7 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution)
 * [DocString documentation](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/blob/main/app/src/main/java/com/example/plannet/Entrant/EntrantDBConnector.java)
+[Sprint Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Sprint)
 
 ### Other Useful Links:
 * [Class Rough Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Class-Rough-Planning)
