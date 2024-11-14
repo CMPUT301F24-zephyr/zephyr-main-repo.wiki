@@ -78,7 +78,7 @@ This page is a record of our individual contributions to the project.
 * Tried to make a functioning register button that allows entrant to sign up for events
 
 
-# Part 2
+# Part 4
 ### Aafiya
 
 ### Eric
