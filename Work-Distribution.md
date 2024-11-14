@@ -76,3 +76,20 @@ This page is a record of our individual contributions to the project.
 * Adding docstrings
 * Tried to add new acitivity for entrant navigation bar
 * Tried to make a functioning register button that allows entrant to sign up for events
+
+
+# Part 2
+### Aafiya
+
+### Eric
+
+### Hana
+
+### Jonathan
+* Updated wiki for part 4
+
+### Moe
+* Polished entrant/organizer role switching functionality
+
+### Tejas
+* Finished Entrant XML files
