@@ -24,7 +24,7 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution#part-3)
 * [DocString documentation](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/blob/main/app/src/main/java/com/example/plannet/Entrant/EntrantDBConnector.java)
-* [Sprint Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Sprint#part-3)
+* [Sprint Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Sprint-Planning#part-3)
 
 ### Project Part 4 Deliverables (**WIP**):
 * [Code Base of Prototype](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo)
@@ -33,7 +33,7 @@
 * [UML Diagram (Object-Oriented Design)](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/UML-Diagram-(Object%E2%80%90Oriented-Design))
 * [Product Backlog](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-* [Sprint Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Sprint#part-4)
+* [Sprint Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Sprint-Planning#part-4)
 * [Demonstration] - When app is functional, record a video and put it here in case our live demo fails.
 * [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution#part-4)
 
