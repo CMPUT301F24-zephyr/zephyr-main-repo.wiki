@@ -1,4 +1,9 @@
 This page is a record of our individual contributions to the project.
+Quick links:
+[Part 2](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution#part-2)
+[Part 3](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution#part-3)
+[Part 4](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution#part-4)
+
 # Part 2
 ### Aafiya
 * UI Mockups 
