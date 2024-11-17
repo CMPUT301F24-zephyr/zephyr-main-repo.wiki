@@ -31,6 +31,8 @@ https://github.com/journeyapps/zxing-android-embedded
 ### Firebase DocReference
 - Lab5
 - https://firebase.google.com/docs/reference/js/v8/firebase.firestore.DocumentReference
+- https://www.geeksforgeeks.org/synchronization-in-java/
+- https://www.baeldung.com/java-callback-functions
 
 ### ArrayAdapter
 - Lab5
