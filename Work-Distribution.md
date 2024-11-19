@@ -92,6 +92,7 @@ Quick links:
 
 ### Jonathan
 * Updated wiki for part 4
+* Created Admin XML files
 
 ### Moe
 * Polished entrant/organizer role switching functionality
