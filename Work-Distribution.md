@@ -50,7 +50,7 @@ Quick links:
 * Implementing Entrant profile
 
 ### Jonathan
-* Reprganization of Object-Oriented design to be more specific for implementation
+* Reorganization of Object-Oriented design to be more specific for implementation
 * Updated wiki for part 3
 * XML creation for Organizer pages to match UI mockups
 * Created docsctrings for most classes and methods related to UI and Organizer
@@ -96,6 +96,8 @@ Quick links:
 ### Jonathan
 * Updated wiki for part 4
 * Created Admin XML files
+* Added functionality for organizers to view details of a previously created event
+* Added functionality for organizers to view a list of all entrants for an event and filter based on status (Pending, chosen, accepted, rejected)
 
 ### Moe
 * Polished entrant/organizer role switching functionality
