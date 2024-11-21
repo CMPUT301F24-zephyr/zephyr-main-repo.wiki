@@ -98,6 +98,7 @@ Quick links:
 * Created Admin XML files
 * Added functionality for organizers to view details of a previously created event
 * Added functionality for organizers to view a list of all entrants for an event and filter based on status (Pending, chosen, accepted, rejected)
+* Added functionality for organizers to view a specific entrant on an event waitlist's info
 
 ### Moe
 * Polished entrant/organizer role switching functionality
