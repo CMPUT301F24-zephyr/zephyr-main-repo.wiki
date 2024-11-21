@@ -85,6 +85,9 @@ Quick links:
 
 # Part 4
 ### Aafiya
+* IN PROGRESS: updating entrant UML, test scanning on actual phone not emulator
+* fixed bugs in camera initialization for scanning
+* scanning QR Codes to view event details works!
 
 ### Eric
 
