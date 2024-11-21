@@ -37,3 +37,6 @@ https://github.com/journeyapps/zxing-android-embedded
 ### ArrayAdapter
 - Lab5
 
+### OrganizerViewEntrantsFragment
+Filtering with multiple filters at the same time:
+CodeWithCal https://www.youtube.com/watch?v=liGwWbR-2D8&ab_channel=CodeWithCal
