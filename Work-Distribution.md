@@ -91,8 +91,6 @@ Quick links:
 
 ### Eric
 
-### Hana
-
 ### Jonathan
 * Updated wiki for part 4
 * Created Admin XML files
