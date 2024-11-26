@@ -97,6 +97,9 @@ Quick links:
 * Added functionality for organizers to view details of a previously created event
 * Added functionality for organizers to view a list of all entrants for an event and filter based on status (Pending, chosen, accepted, rejected)
 * Added functionality for organizers to view a specific entrant on an event waitlist's info
+* Added saving and retrieving profile pictures and event posters in Firebase Storage
+* Added organizers creating, updating and removing posters for events
+* Added default avatars for entrants chosen deterministically based on user ID
 
 ### Moe
 * Polished entrant/organizer role switching functionality
