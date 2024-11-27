@@ -1,16 +1,9 @@
 # Mockups:
 ## Entrant:
 <img width="224" alt="Screenshot 2024-11-26 at 9 25 52 PM" src="https://github.com/user-attachments/assets/e0a0c819-b3ba-49f4-8b36-ac43ec1052a7">
+<img width="223" alt="Screenshot 2024-11-26 at 9 26 36 PM" src="https://github.com/user-attachments/assets/6238f61e-230e-472c-87b2-d42c12563b07">
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/d3973705-d5c3-403f-b525-3e1048c814cc">
 
-![First Time Login](https://github.com/user-attachments/assets/47b6ff60-9d73-4da1-a83e-df0304585d2c)
-![image](https://github.com/user-attachments/assets/8fe79ad3-9ca2-4c39-a7d7-5e9c389db305)
-![image](https://github.com/user-attachments/assets/43244ec3-0f90-405a-86cf-5da4dd9953aa)
-![image](https://github.com/user-attachments/assets/c16f8e19-84d2-488f-b030-fbf6778dd024)
-![image](https://github.com/user-attachments/assets/cd46b6dd-e87e-4622-ad04-6106ec05184e)
-![image](https://github.com/user-attachments/assets/424c09ed-a6de-40dd-8051-9cb09dff20f3)
-![image](https://github.com/user-attachments/assets/c143d821-e0ac-48bd-a8bb-24948fa4e83d)
-![image](https://github.com/user-attachments/assets/97b76c4a-f7be-4837-bc90-8ed0446839d7)
-![image](https://github.com/user-attachments/assets/f64656df-2c33-4b3a-b0ae-2bf73ffdf1dc)
 
 
 ## Organizer:
