@@ -1,5 +1,7 @@
 # Mockups:
 ## Entrant:
+<img width="224" alt="Screenshot 2024-11-26 at 9 25 52 PM" src="https://github.com/user-attachments/assets/e0a0c819-b3ba-49f4-8b36-ac43ec1052a7">
+
 ![First Time Login](https://github.com/user-attachments/assets/47b6ff60-9d73-4da1-a83e-df0304585d2c)
 ![image](https://github.com/user-attachments/assets/8fe79ad3-9ca2-4c39-a7d7-5e9c389db305)
 ![image](https://github.com/user-attachments/assets/43244ec3-0f90-405a-86cf-5da4dd9953aa)
