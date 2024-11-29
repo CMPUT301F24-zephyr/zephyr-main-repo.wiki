@@ -85,9 +85,13 @@ Quick links:
 
 # Part 4
 ### Aafiya
-* IN PROGRESS: updating entrant UML, test scanning on actual phone not emulator
-* fixed bugs in camera initialization for scanning
-* scanning QR Codes to view event details works!
+* IN PROGRESS: updating entrant UML
+* Fixed bugs in camera initialization for scanning
+* Scanning QR Codes to view event details works
+* Adjusted QR code scanning for easier user experience
+* Set up NotificationService to listen for and unload notifications stored in Firebase as Android system notifications (show up in notification drawer)
+* Created helper function to handle adding notifications to Firebase
+* TO DO: figure out notification specifics (click actions, looks, etc), in-app notifs?
 
 ### Eric
 
