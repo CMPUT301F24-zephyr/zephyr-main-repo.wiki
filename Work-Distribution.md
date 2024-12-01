@@ -115,6 +115,7 @@ Quick links:
 * Register safeguard for geolocation restricted events
 * Added notif manager for organizers to send notifs based on each event (pushing body messages to Firebase under notifications collection)
 * notifications preferences for user on app startup and a switch to save/change preference
+* instrumental testing for navigations in app and creating event / unit testing for premade classes and their getters/setters
 
 
 ### Tejas
