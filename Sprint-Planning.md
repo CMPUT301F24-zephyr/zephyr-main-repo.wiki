@@ -32,8 +32,21 @@ Tejas - Complete functionality to allow entrants to register for events. Work on
 Jonathan - Complete functionality for organizer to view their event info and entrant lists. Work on admin XML if time  
 Moe - Create notification manager for organizer  
 Aafiya - Work on notifications for entrant  
-Eric - Create lottery manager for organizer  
+Eric - Create lottery manager for organizer
 
+### Week 2
+Met on November 21. The plan for this week:
+In general, everyone will fix bugs, typos, and visual issues as they see them
+Tejas - Complete functionality for entrants to view event lists and profile picture integration
+Jonathan - Create the lottery manager and assist with profile picture/posters being added to app
+Moe - Create organizer notification manager and admin functionality
+Aafiya - Finish functionality for entrant notifications receiving and push notifications in app. Also QR code scanning fixes
+Eric - Stat admin functionality
 
+### Week 3
+Met on November 28. Plan until the weekend:
+Everyone will try to fix bugs and visual issues as they see them, additionally will work as a team to create presentation script and video
+Not much left to complete except bugs. Communicate as group when bugs are found to solve them as a team.
+Ensure we have docstrings and sufficient tests within the app.
 
 
