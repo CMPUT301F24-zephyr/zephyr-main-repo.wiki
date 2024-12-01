@@ -110,10 +110,12 @@ Quick links:
 ### Moe
 * Polished entrant/organizer role switching functionality
 * Added admin button + role switch functionality on Firebase to display depending on user
-* Added functionality for admins to view/deleteevents, view/delete userIDs, view/delete qr codes
+* Completed Admin user stories (browse/delete options for all options) with adapters for list viewing
 * Added geolocation functionality for entrants + DB updates (long/latitude)
 * Register safeguard for geolocation restricted events
 * Added notif manager for organizers to send notifs based on each event (pushing body messages to Firebase under notifications collection)
+* notifications preferences for user on app startup and a switch to save/change preference
+
 
 ### Tejas
 * Finished Entrant XML files
