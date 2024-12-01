@@ -104,6 +104,8 @@ Quick links:
 * Added saving and retrieving profile pictures and event posters in Firebase Storage
 * Added organizers creating, updating and removing posters for events
 * Added default avatars for entrants chosen deterministically based on user ID
+* Added lottery system to connect with firebase and choose entrants to move to chosen list from pending list in app GUI
+* Bug fixing
 
 ### Moe
 * Polished entrant/organizer role switching functionality
