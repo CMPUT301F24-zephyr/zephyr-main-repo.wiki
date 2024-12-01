@@ -120,3 +120,9 @@ Quick links:
 
 ### Tejas
 * Finished Entrant XML files
+* Added functionality to display and update entrant details 
+* Added functionality to register for events
+* Added functionality for entrants to view all relevant events and filter based on status (Pending, chosen, accepted, declined)
+* Added functionality for entrants to be able to select a specific event and view it's details
+* Added functionality for entrants to be able to accept/decline invites and unregister for events
+* Added partial functionality to select and display profile pictures and also to save them to Firebase
