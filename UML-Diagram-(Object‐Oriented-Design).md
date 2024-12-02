@@ -1,10 +1,3 @@
-From Part 3:
-<img width="655" alt="Screenshot 2024-11-08 at 3 37 33 PM" src="https://github.com/user-attachments/assets/e740ca06-2348-40d1-a804-ab4803453253">
-
-![UML301](https://github.com/user-attachments/assets/0775c693-1521-4a52-ba67-ec8c17b7491b)
-
-## PART 4
-
 Functionality Classes UML Class Diagram:
 ![uml301 - Functionality](https://github.com/user-attachments/assets/74474294-6a5e-47c4-baad-5ad7a7e93970)
 
@@ -16,6 +9,7 @@ Entrant and Admin UI Class Diagram:
 
 Organizer UI Class Diagram:
 * For readability and space, some functionality classes and UI classes from the Functionality Classes UML and Entrant and Admin UI Class Diagram have been minimized or removed, to focus on relationships between organizer UI classes:
-![uml301 - OrganizerUI](https://github.com/user-attachments/assets/6e80c610-d1fe-4673-acb0-dd96e3d172ac)
+![uml301 - OrganizerUI](https://github.com/user-attachments/assets/ed179c43-ac1c-4b22-90c6-4b5e9eeb4b04)
+
 
 
