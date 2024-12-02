@@ -4,7 +4,7 @@
 <img width="223" alt="Screenshot 2024-11-26 at 9 26 36 PM" src="https://github.com/user-attachments/assets/6238f61e-230e-472c-87b2-d42c12563b07">
 <img width="191" alt="image" src="https://github.com/user-attachments/assets/d653bb9c-8f72-4357-a6b7-60a07ab52073">
 <img width="223" alt="image" src="https://github.com/user-attachments/assets/75fc6275-6d1a-48c6-9a90-c45b67f86020">
-<img width="223" alt="image" src="https://github.com/user-attachments/assets/b68c32f1-f496-4187-8117-b7c1b10f595e">
+<img width="175" alt="image" src="https://github.com/user-attachments/assets/7ce9e2a1-65b7-4de4-93e1-9fa1e60a9d4f">
 <img width="192" alt="image" src="https://github.com/user-attachments/assets/54f72657-9159-4251-8ef5-c92fdfa2e18b">
 <img width="228" alt="image" src="https://github.com/user-attachments/assets/fb0512c2-6225-42c9-8d83-71a9886b96d1">
 <img width="228" alt="image" src="https://github.com/user-attachments/assets/2b321aa1-1a8d-48c8-9ed4-34c8a64089e5">
