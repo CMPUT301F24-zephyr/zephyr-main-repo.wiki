@@ -7,8 +7,7 @@
 <img width="175" alt="image" src="https://github.com/user-attachments/assets/7ce9e2a1-65b7-4de4-93e1-9fa1e60a9d4f">
 <img width="192" alt="image" src="https://github.com/user-attachments/assets/54f72657-9159-4251-8ef5-c92fdfa2e18b">
 <img width="177" alt="image" src="https://github.com/user-attachments/assets/e8d368e1-8459-415a-b2c4-fb91352cddce">
-<img width="228" alt="image" src="https://github.com/user-attachments/assets/2b321aa1-1a8d-48c8-9ed4-34c8a64089e5">
-<img width="237" alt="image" src="https://github.com/user-attachments/assets/52be7e64-9118-4b84-a18c-7327b97b7aec">
+<img width="182" alt="image" src="https://github.com/user-attachments/assets/c7b8cf9f-fc45-43d0-aaa9-486e03acb489">
 
 
 
@@ -25,6 +24,7 @@
 <img width="218" alt="image" src="https://github.com/user-attachments/assets/72ac1a58-09f4-4a25-91f3-dbfe20454ac6">
 <img width="218" alt="image" src="https://github.com/user-attachments/assets/ad87e9b9-ca35-457c-9f0d-cd985c833e23">
 <img width="218" alt="image" src="https://github.com/user-attachments/assets/a6a3ee13-1e38-4e98-9895-1d380799ee90">
+<img width="185" alt="image" src="https://github.com/user-attachments/assets/ca63b5b0-daf6-4ab1-9080-8528bcc1e143">
 
 
 ## Admin:
