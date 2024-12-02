@@ -1,31 +1,26 @@
 # Mockups:
 ## Entrant:
-<img width="224" alt="Screenshot 2024-11-26 at 9 25 52 PM" src="https://github.com/user-attachments/assets/e0a0c819-b3ba-49f4-8b36-ac43ec1052a7">
-<img width="223" alt="Screenshot 2024-11-26 at 9 26 36 PM" src="https://github.com/user-attachments/assets/6238f61e-230e-472c-87b2-d42c12563b07">
-<img width="191" alt="image" src="https://github.com/user-attachments/assets/d653bb9c-8f72-4357-a6b7-60a07ab52073">
-<img width="178" alt="image" src="https://github.com/user-attachments/assets/43dcac00-6dfe-4496-b754-da751c5017ac">
-<img width="175" alt="image" src="https://github.com/user-attachments/assets/7ce9e2a1-65b7-4de4-93e1-9fa1e60a9d4f">
-<img width="192" alt="image" src="https://github.com/user-attachments/assets/54f72657-9159-4251-8ef5-c92fdfa2e18b">
-<img width="177" alt="image" src="https://github.com/user-attachments/assets/e8d368e1-8459-415a-b2c4-fb91352cddce">
-<img width="182" alt="image" src="https://github.com/user-attachments/assets/c7b8cf9f-fc45-43d0-aaa9-486e03acb489">
-
-
+![image](https://github.com/user-attachments/assets/44187f17-3dd9-414e-a528-6f54ff62c39f)
+![image](https://github.com/user-attachments/assets/7653bc64-cb0d-4d68-a65a-fbdb20e8dfbd)
+![image](https://github.com/user-attachments/assets/b37e1875-97fb-4c15-8a5a-368a60cab9f4)
+![image](https://github.com/user-attachments/assets/9aaa171b-d85f-44fa-9349-d6e8bb548f80)
+![image](https://github.com/user-attachments/assets/aa05ff74-0eee-4a04-9205-b058c7185540)
+![image](https://github.com/user-attachments/assets/48306b29-dcd1-4d07-b6fc-9ccc72530e5a)
+![image](https://github.com/user-attachments/assets/2fc63a59-6655-4839-a69e-dfa47a3b3306)
+![image](https://github.com/user-attachments/assets/6201a80d-3d27-4464-8612-e5a0ad02c842)
 
 ## Organizer:
-<img width="222" alt="image" src="https://github.com/user-attachments/assets/580eeba6-7d5b-4c0b-bdd7-dc684d742b29">
-<img width="222" alt="image" src="https://github.com/user-attachments/assets/d0205677-1870-4a68-8527-eac358324012">
-<img width="222" alt="image" src="https://github.com/user-attachments/assets/366c465b-f3f5-4fd7-a91a-2257895b2083">
-<img width="222" alt="image" src="https://github.com/user-attachments/assets/5ce1b356-feb2-49d6-b331-4260222927f4">
-<img width="222" alt="image" src="https://github.com/user-attachments/assets/4f5c285e-8577-4326-90c3-545a6fe7825f">
-<img width="222" alt="image" src="https://github.com/user-attachments/assets/12bbd68c-eb38-42a6-835f-1d43405fc463">
-<img width="228" alt="image" src="https://github.com/user-attachments/assets/0e33b3e3-15de-483b-b007-88c065eb1e49">
-<img width="228" alt="image" src="https://github.com/user-attachments/assets/cdab17e0-b0e7-4572-8a25-50000bb16ff3">
-<img width="379" alt="image" src="https://github.com/user-attachments/assets/9597896f-e004-469e-aeb0-7a35a2e7ab8b">
-<img width="218" alt="image" src="https://github.com/user-attachments/assets/72ac1a58-09f4-4a25-91f3-dbfe20454ac6">
-<img width="218" alt="image" src="https://github.com/user-attachments/assets/ad87e9b9-ca35-457c-9f0d-cd985c833e23">
-<img width="218" alt="image" src="https://github.com/user-attachments/assets/a6a3ee13-1e38-4e98-9895-1d380799ee90">
-<img width="185" alt="image" src="https://github.com/user-attachments/assets/ca63b5b0-daf6-4ab1-9080-8528bcc1e143">
-
+![image](https://github.com/user-attachments/assets/6667b2aa-d1f9-40ce-944d-a082f31cd179)
+![image](https://github.com/user-attachments/assets/e5bae6e0-4d34-4892-b339-77e89828ad01)
+![image](https://github.com/user-attachments/assets/218ac8e8-79fb-45d9-927b-09693a421cb6)
+![image](https://github.com/user-attachments/assets/30f32abc-b597-4987-a8a6-427c6bea4338)
+![image](https://github.com/user-attachments/assets/e78322c3-16d0-4b00-8384-caeb57bd1a38)
+![image](https://github.com/user-attachments/assets/e24283e5-251d-4289-8a89-c76fdffd2fed)
+![image](https://github.com/user-attachments/assets/301204de-87f9-49ef-a562-8721625065a3)
+![image](https://github.com/user-attachments/assets/1f00d348-f48c-4156-aaa7-f47304abbdc2)
+![image](https://github.com/user-attachments/assets/58293ad9-496c-46ea-a03f-e65f3efd1a02)
+![image](https://github.com/user-attachments/assets/8f2d736d-a57a-4be0-b260-e6fca41ba698)
+![image](https://github.com/user-attachments/assets/8075a435-e953-499a-89b1-7c3db464653e)
 
 ## Admin:
 ![Admin1](https://github.com/user-attachments/assets/8dfb8373-c7e4-4636-88bd-5493aecff82d)
