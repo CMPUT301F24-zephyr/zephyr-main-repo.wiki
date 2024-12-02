@@ -9,7 +9,8 @@ Entrant and Admin UI Class Diagram:
 
 Organizer UI Class Diagram:
 * For readability and space, some functionality classes and UI classes from the Functionality Classes UML and Entrant and Admin UI Class Diagram have been minimized or removed, to focus on relationships between organizer UI classes:
-![uml301 - OrganizerUI](https://github.com/user-attachments/assets/ed179c43-ac1c-4b22-90c6-4b5e9eeb4b04)
+![uml301 - OrganizerUI](https://github.com/user-attachments/assets/bbf2035c-b293-4cf2-9272-97d0c7c232ac)
+
 
 
 
