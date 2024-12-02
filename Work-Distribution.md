@@ -116,7 +116,8 @@ Quick links:
 * Added notif manager for organizers to send notifs based on each event (pushing body messages to Firebase under notifications collection)
 * notifications preferences for user on app startup and a switch to save/change preference
 * instrumental testing for navigations in app and creating event / unit testing for premade classes and their getters/setters
-
+* added google maps API and mapping pin-point coordinates to the app which follows the safeguard from earlier (if their location is not set up)
+* code clean-up (for unused methods, redundant code)
 
 ### Tejas
 * Finished Entrant XML files
