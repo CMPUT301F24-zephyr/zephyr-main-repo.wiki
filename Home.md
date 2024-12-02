@@ -26,7 +26,7 @@
 * [DocString documentation](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/blob/main/app/src/main/java/com/example/plannet/Entrant/EntrantDBConnector.java)
 * [Sprint Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Sprint-Planning#part-3)
 
-### Project Part 4 Deliverables (**WIP**):
+### Project Part 4 Deliverables:
 * [Code Base of Prototype](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo)
 * [Code Documentation](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/tree/main/doc/javadocs)
 * [Test Cases - View the test files in these folders!](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/tree/main/app/src)
