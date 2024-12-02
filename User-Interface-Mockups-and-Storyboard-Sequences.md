@@ -2,8 +2,7 @@
 ## Entrant:
 <img width="224" alt="Screenshot 2024-11-26 at 9 25 52 PM" src="https://github.com/user-attachments/assets/e0a0c819-b3ba-49f4-8b36-ac43ec1052a7">
 <img width="223" alt="Screenshot 2024-11-26 at 9 26 36 PM" src="https://github.com/user-attachments/assets/6238f61e-230e-472c-87b2-d42c12563b07">
-![image](https://github.com/user-attachments/assets/ecc8beed-687e-401c-9c54-c77de903fdc2)
-
+<img width="152" alt="image" src="https://github.com/user-attachments/assets/6f95edf9-7d01-42ce-9c24-8ee52afbe054">
 <img width="223" alt="image" src="https://github.com/user-attachments/assets/75fc6275-6d1a-48c6-9a90-c45b67f86020">
 <img width="223" alt="image" src="https://github.com/user-attachments/assets/b68c32f1-f496-4187-8117-b7c1b10f595e">
 <img width="228" alt="image" src="https://github.com/user-attachments/assets/fe9981e1-5020-4d54-a7b8-562bf6e7c5fa">
