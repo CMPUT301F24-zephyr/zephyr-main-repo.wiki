@@ -34,7 +34,7 @@
 * [Product Backlog](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Sprint Planning](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Sprint-Planning#part-4)
-* [Demonstration] - When app is functional, record a video and put it here in case our live demo fails.
+* [Demonstration Video](https://drive.google.com/file/d/1xtgwsdiQdheu7tgtTdEv9q-d1sLaD9Mj/view?usp=sharing)
 * [Tool Use/Work Distribution](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/Work-Distribution#part-4)
 
 ### Other Useful Links:
