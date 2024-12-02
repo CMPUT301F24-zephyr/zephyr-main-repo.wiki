@@ -1,9 +1,13 @@
+From Part 3:
 <img width="655" alt="Screenshot 2024-11-08 at 3 37 33 PM" src="https://github.com/user-attachments/assets/e740ca06-2348-40d1-a804-ab4803453253">
 
 ![UML301](https://github.com/user-attachments/assets/0775c693-1521-4a52-ba67-ec8c17b7491b)
 
+## PART 4
+
 Functionality Classes UML Class Diagram:
-![uml301 - Functionality](https://github.com/user-attachments/assets/4694a13b-cc36-4d02-a47a-d2ecd7612442)
+![uml301 - Functionality](https://github.com/user-attachments/assets/74474294-6a5e-47c4-baad-5ad7a7e93970)
+
 
 Entrant and Admin UI Class Diagram:
 * For readability and space, some functionality classes seen in the Functionality Classes UML above have been minimized, to focus on the relationships between UI classes.
