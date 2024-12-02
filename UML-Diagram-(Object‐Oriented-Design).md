@@ -8,5 +8,6 @@ Functionality Classes UML Class Diagram:
 Entrant and Admin UI Class Diagram:
 * For readability and space, some functionality classes seen in the Functionality Classes UML above have been minimized, to focus on the relationships between UI classes.
 ![uml301 - EntrantAdminUIpt1](https://github.com/user-attachments/assets/57c82ea6-4abd-47a6-9eb5-00b03a59f624)
+![uml301 - EntrantAdminUIpt2](https://github.com/user-attachments/assets/7e98639c-36b4-43a0-957d-23208e97c319)
 
 
