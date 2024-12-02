@@ -13,6 +13,9 @@ https://stackoverflow.com/questions/2785485/is-there-a-unique-android-device-id/
 ### EntrantManager
 Lambda expressions; lab 5
 
+### Notifications
+https://developer.android.com/develop/ui/views/notifications/build-notification
+
 ### QR CODE
 Qr code: 
 https://www.geeksforgeeks.org/how-to-generate-qr-code-in-android/
