@@ -2,6 +2,11 @@
 
 ![UML301](https://github.com/user-attachments/assets/0775c693-1521-4a52-ba67-ec8c17b7491b)
 
-Functionality Classed UML Class Diagram:
+Functionality Classes UML Class Diagram:
 ![uml301 - Functionality](https://github.com/user-attachments/assets/4694a13b-cc36-4d02-a47a-d2ecd7612442)
+
+Entrant and Admin UI Class Diagram:
+* For readability and space, some functionality classes seen in the Functionality Classes UML above have been minimized, to focus on the relationships between UI classes.
+![uml301 - EntrantAdminUIpt1](https://github.com/user-attachments/assets/57c82ea6-4abd-47a6-9eb5-00b03a59f624)
+
 
