@@ -1,7 +1,7 @@
 # Mockups:
 ## Entrant:
-![image](https://github.com/user-attachments/assets/44187f17-3dd9-414e-a528-6f54ff62c39f)
-![image](https://github.com/user-attachments/assets/7653bc64-cb0d-4d68-a65a-fbdb20e8dfbd)
+![image](https://github.com/user-attachments/assets/2560479b-5008-4f5e-ad0e-a29414afa7de)
+![image](https://github.com/user-attachments/assets/8cab975d-eb52-4a8a-a4ca-e3b0ccb01c37)
 ![image](https://github.com/user-attachments/assets/b37e1875-97fb-4c15-8a5a-368a60cab9f4)
 ![image](https://github.com/user-attachments/assets/9aaa171b-d85f-44fa-9349-d6e8bb548f80)
 ![image](https://github.com/user-attachments/assets/aa05ff74-0eee-4a04-9205-b058c7185540)
