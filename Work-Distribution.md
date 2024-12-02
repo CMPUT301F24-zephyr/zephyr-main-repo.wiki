@@ -115,12 +115,12 @@ Quick links:
 * Added geolocation functionality for entrants + DB updates (long/latitude)
 * Register safeguard for geolocation restricted events
 * Added notif manager for organizers to send notifs based on each event (pushing body messages to Firebase under notifications collection)
-* notifications preferences for user on app startup and a switch to save/change preference
-* instrumental testing for navigations in app and creating event / unit testing for premade classes and their getters/setters
-* added google maps API and mapping a marker based on the user's coordinates on the app which follows the safeguard from earlier (if their location is not set up)
-* code clean-up (for unused methods, redundant code)
-* UI adjustments (remove top-toolbar + redundant padding + gradient to background)
-* javadocs
+* Added notifications preferences dialog for user on app startup and a switch to save/change preference in entrant notifications UI
+* Instrumental testing for navigations in app and creating event / unit testing for premade classes and their getters/setters
+* Added google maps API and mapping a marker based on the user's coordinates on the app which follows the safeguard from earlier (if their location is not set up)
+* Code clean-up (for unused methods, redundant code)
+* UI adjustments (remove top-toolbar + redundant padding, added gradient to background)
+* Generated/uploaded javadocs to repo
 
 ### Tejas
 * Finished Entrant XML files
