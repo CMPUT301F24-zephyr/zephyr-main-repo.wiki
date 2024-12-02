@@ -28,7 +28,7 @@
 
 ### Project Part 4 Deliverables (**WIP**):
 * [Code Base of Prototype](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo)
-* [Code Documentation] - FIGURE OUT JAVADOC AND LINK IT HERE
+* [Code Documentation](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/tree/main/doc/javadocs)
 * [Test Cases - View the test files in these folders!](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/tree/main/app/src)
 * [UML Diagram (Object-Oriented Design)](https://github.com/CMPUT301F24-zephyr/zephyr-main-repo/wiki/UML-Diagram-(Object%E2%80%90Oriented-Design))
 * [Product Backlog](https://github.com/orgs/CMPUT301F24-zephyr/projects/1)
