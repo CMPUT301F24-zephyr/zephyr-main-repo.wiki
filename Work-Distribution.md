@@ -94,6 +94,11 @@ Quick links:
 * In-app invites with array adapter in notification drawer, connects to view event details
 
 ### Eric
+* Added functionality of lottery system for organizers to draw a list of participants from the pending list
+* Added functionality for entrants to reject an event after being selected
+* Added functionality to connect creating events page to lottery system with the draw number
+* Added Redirection for organizers after creating an event
+* Bug fixing (minor bugs, focusing on fixing the code wrote by myself)
 
 ### Jonathan
 * Updated wiki for part 4
